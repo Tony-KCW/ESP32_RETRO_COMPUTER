@@ -1,0 +1,23 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,10.0.8-1.fc45*%
+%TF.CreationDate,2026-12-29T18:07:48+08:00*%
+%TF.ProjectId,ESP32_RETRO_COMPUTER,45535033-325f-4524-9554-524f5f434f4d,rev?*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Profile,NP*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 10.0.8-1.fc45) date 2026-12-29 18:07:48*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+%TA.AperFunction,Profile*%
+%ADD10C,0.050000*%
+%TD*%
+G04 APERTURE END LIST*
+D10*
+X89790000Y-18260000D02*
+X243820000Y-18260000D01*
+X243820000Y-120380000D01*
+X89790000Y-120380000D01*
+X89790000Y-18260000D01*
+M02*
